@@ -3,7 +3,7 @@ status: "indexed"
 source: "https://github.com/heyjunpenn/awesome-jev"
 repository: "heyjunpenn/awesome-jev"
 summary: "一个社区维护的、收录约 944 个基于 Jev（TypeSafe AI 的 System One 类型化决策模型）的开源项目目录，按 11 个类别整理并附项目描述。"
-topics: ["Jev", "TypeSafe AI", "System One", "typed decisions", "awesome list", "open-source catalog"]
+topics: ["Jev", "TypeSafe AI", "System One", "typed decisions", "Pi Agent", "Personal Agent", "数据爬取", "智能路由与筛选", "awesome list", "open-source catalog"]
 assessment: "not-tested"
 ---
 
@@ -20,7 +20,7 @@ assessment: "not-tested"
 
 ## 我关注的原因
 
-未提供，不推测个人偏好
+后续在基于 Pi Agent 构建 Personal Agent 或数据爬取项目时，用于检索可引入的 Jev（System One 类型化决策）模型、扩展（如 pi-typesafe）与低延迟筛选/路由方案，提升节点判断与抽取效率。
 
 ## 一句话说明
 
@@ -52,6 +52,7 @@ assessment: "not-tested"
 
 ## 什么情况下重新考虑
 
+- 当基于 Pi Agent 构建 Personal Agent 或开发数据爬取管线，需要低延迟类型化判断（分类、过滤、路由、DOM 动作选择）替代长文本 LLM 调用时，优先回查其中的 pi-typesafe、Jev-like 模型及浏览器操作分类
 - 当需要在某特定语言（如 Rust、Zig、Elixir、PHP）中寻找 Jev 客户端时，回查 SDKs &amp; clients 分类
 - 当需要自托管或本地部署 Jev 兼容决策服务时，回查 Jev-like models 分类并逐一核验许可证与硬件要求
 - 当需要把 Jev 接入具体框架（Laravel、Vercel AI SDK、LangWatch、Postgres 等）时，回查 Frameworks &amp; integrations 分类
@@ -64,5 +65,9 @@ assessment: "not-tested"
 - TypeSafe AI
 - System One
 - typed decisions
+- Pi Agent
+- Personal Agent
+- 数据爬取
+- 智能路由与筛选
 - awesome list
 - open-source catalog
